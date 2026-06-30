@@ -72,8 +72,22 @@ namespace try_catch_practise
             // ==================================
             // |             TASK 3             |
             // ==================================
-            //CreditCard card = new CreditCard("1234567890123456", "Іванов Іван Іванович", "123", "12/25");
-            //card.show();
+            //CreditCard card1 = new CreditCard("1234567890123456", "Іванов Іван Іванович", "123", "12/25", 1500);
+            //CreditCard card2 = new CreditCard("9876543210987654", "Петров Петро Петрович", "456", "06/24", 2000);
+            //card1.show();
+            //card2.show();
+
+            //card1 -= 500;
+            //card2 += 500;
+            //card1.show();
+            //card2.show();
+
+            //Console.WriteLine("Порівняння карток:");
+            //Console.WriteLine($"Картка 1 > Картка 2: {card1 > card2}");
+            //Console.WriteLine($"Картка 1 < Картка 2: {card1 < card2}");
+            //Console.WriteLine($"Картка 1 == Картка 2: {card1 == card2}");
+            //Console.WriteLine($"Картка 1 != Картка 2: {card1 != card2}");
+            //Console.WriteLine($"Картка 1 Equals Картка 2: {card1.Equals(card2)}");
 
             // ==================================
             // |             TASK 4             |
